@@ -1,0 +1,15 @@
+JSON
+{
+  "name": "node-app-runner",
+  "version": "1.0.0",
+  "description": "Node.js HTTP service and binary runner",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "license": "ISC"
+}
